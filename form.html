@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        background-color: rgb(243, 243, 188);
+        align-items: center;
+    }
+    </style>
+</head>
+<body>
+   
+
+    <form event.preventDefault() >
+        <table align="center" id="form">
+            <tr>
+                <td>
+                    <label for="name">Name:</label>  </td>
+                <td><input type="text" name="name" id="name">  </td>
+              
+            </tr>
+            <tr>
+                <td> <label>ID:</label></td>
+                <TD><INPUT type="TEXT">
+                </TD>
+            </tr>
+            <TR>
+                <TD>
+                    <label>Email:</label>
+                </TD>
+                <td><input type="email"></td>
+            </TR>
+            <tr>
+                <td>
+                    <label>Password</label>
+                </td>
+                <td>
+                    <input type="password">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label>Age</label>
+                </td>
+                <td>
+                    <input type="number">
+                </td>
+            </tr>
+            <tr>
+                <td><label>Address</label></td>
+                <td><input type="textarea"></td>
+            </tr>
+            <tr>
+                <TD><label>semester</label></TD>
+               <TD> <select >sem<option value="sem1" >SEM1</option> 
+                    <option value="sem2">SEM2</option>
+                    <OPTION value="SEM3">SEM3</OPTION>
+                    <OPTION value="SEM4">SEM4</OPTION>
+                    <OPTION value="SEM5">SEM5</OPTION>
+
+                    <OPTION value="SEM6">SEM6</OPTION>
+                    <OPTION value="SEM7">SEM7</OPTION>
+                    <OPTION value="SEM8">SEM8</OPTION>
+                </select>
+               </TD></tr>
+            <tr>
+                <td>
+                    <label>Favourite Sub</label>
+                </td>
+                <td>
+                    <input type="checkbox" name="DM" id="dm">DM
+                <input type="checkbox">OOPS
+                
+                    <input type="checkbox">COA
+                
+                
+                   <input type="checkbox">DBMS
+                
+                <input type="checkbox">OS</TD>
+            </tr>
+            <TR><td><label>Gender</label></td>
+            <td><input type="radio" name="Female" id="female">Female
+            <input type="radio" name="male" id="male">Male</td>
+        </TR>
+        <tr ><td colspan="2" align="center"><button type="submit" id="button" style="background-color: rgb(106, 197, 219);">Submit</button></td></tr>
+        </table>
+
+
+    </form>
+    <script src="form.js"></script>
+   
+</body>
+</html>
